@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "category": "Electrical",
+    "priority": "High",
+    "complaint": "Motor wiring is damaged",
+    "method": "llm",
+    "created_at": "2026-12-26T17:59:31"
+  },
+  {
+    "id": 2,
+    "category": "Mechanical",
+    "priority": "Medium",
+    "complaint": "Conveyor belt is making noise",
+    "method": "llm",
+    "created_at": "2026-12-26T17:59:32"
+  },
+  {
+    "id": 3,
+    "category": "Sensor",
+    "priority": "Medium",
+    "complaint": "Temperature sensor is not responding",
+    "method": "llm",
+    "created_at": "2026-12-26T17:59:33"
+  },
+  {
+    "id": 4,
+    "category": "Electrical",
+    "priority": "High",
+    "complaint": "Machine has stopped due to overheating",
+    "method": "llm",
+    "created_at": "2026-12-26T17:59:33"
+  },
+  {
+    "id": 5,
+    "category": "Electrical",
+    "priority": "High",
+    "complaint": "The motor is overheating and producing a burning smell",
+    "method": "llm",
+    "created_at": "2026-12-26T17:59:34"
+  },
+  {
+    "id": 6,
+    "category": "Unknown",
+    "priority": "Low",
+    "complaint": "Something is wrong with the machine",
+    "method": "llm",
+    "created_at": "2026-12-26T17:59:34"
+  }
+]

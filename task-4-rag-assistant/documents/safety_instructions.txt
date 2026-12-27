@@ -1,0 +1,5 @@
+Machine Safety Instructions
+
+Before any repair: Stop the equipment, isolate the power supply and apply lockout/tagout. Verify zero energy before touching moving or electrical parts. Wear gloves, safety glasses and safety shoes.
+
+Electrical hazards: If you see sparks or smell burning, press the emergency stop, do not touch the equipment and call a qualified electrician.

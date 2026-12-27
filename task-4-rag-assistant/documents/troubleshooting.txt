@@ -1,0 +1,5 @@
+Troubleshooting Guide
+
+Conveyor belt vibration: Common causes are incorrect belt tension, misaligned rollers, worn bearings and material build-up on pulleys. Stop the conveyor, check tension, align rollers, clean pulleys and replace worn bearings.
+
+Motor overheating: Common causes are overload, blocked cooling vents, low voltage and failing bearings. Switch off the motor, let it cool, clean the vents and have an electrician check the supply.

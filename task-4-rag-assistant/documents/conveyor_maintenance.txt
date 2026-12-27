@@ -1,0 +1,5 @@
+Industrial Conveyor Belt - Maintenance Manual
+
+Routine inspection: Inspect belt tension weekly. Check the belt for cuts, fraying and mistracking. Inspect roller and pulley alignment. Listen for unusual noise from bearings.
+
+Lubrication: Lubricate bearings every month, or every 500 operating hours. Do not get lubricant on the belt surface.

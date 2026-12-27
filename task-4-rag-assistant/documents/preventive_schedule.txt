@@ -1,0 +1,6 @@
+Preventive Maintenance Schedule
+
+Daily: visual check for leaks, noise and loose guards.
+Weekly: belt tension and emergency stop test.
+Monthly: bearing lubrication and electrical terminal inspection.
+Quarterly: temperature sensor calibration against a certified reference thermometer. Replace a sensor that differs from the reference by more than 2 degrees Celsius.
